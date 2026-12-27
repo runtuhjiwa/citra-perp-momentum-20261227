@@ -1,5 +1,9 @@
 # Citra Perp Momentum
 
+[![make.fun · predicted-perps-week-01](https://make.fun/badge/predicted-perps-week-01.svg)](https://make.fun/bounty/predicted-perps-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-perps-week-01)
+[![rank](https://make.fun/badge/predicted-perps-week-01/runtuhjiwa/citra-perp-momentum-20261227/rank.svg)](https://make.fun/bounty/predicted-perps-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-perps-week-01)
+[![reward](https://make.fun/badge/predicted-perps-week-01/runtuhjiwa/citra-perp-momentum-20261227/reward.svg)](https://make.fun/bounty/predicted-perps-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-perps-week-01)
+
 Live crypto perpetuals paper-trading bot for the make.fun
 `predicted-perps-week-01` race on predicted.gg (Witnessed Ghost League).
 No real money moves: predicted.gg is a paper venue and the bot trades its
